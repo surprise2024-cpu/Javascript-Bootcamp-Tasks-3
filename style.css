@@ -1,0 +1,116 @@
+:root {
+    --bg:       #0d0d0d;
+    --surface:  #141414;
+    --border:   #2a2a2a;
+    --accent:   #c8a96e;
+    --text:     #f0ece3;
+    --muted:    #888880;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--accent);
+    font-family: Georgia, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+}
+
+form{
+    background: var(--bg);
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 400px;
+    margin: 0 auto;
+    box-shadow: 0 4px 10px var(--border);
+}
+
+label{
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: var(--accent);
+}
+
+input[type="text"], 
+input[type="email"], 
+input[type="password"]{
+    font-family: Georgia, sans-serif;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 2px solid var(--border);
+    border-radius: 6px;
+    font-size: 14px;
+    background: var(--border);
+    transition: border-color 0.3s;
+    color: var(--accent);
+}
+
+input[type="text"]:hover,
+input[type="email"]:hover,
+input[type="password"]:hover{
+    border-color: var(--accent);
+}
+
+button{
+    width: 100%;
+    padding: 12px;
+    background: var(--border);
+    color: var(--accent);
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover{
+    background: var(--accent);
+    color: var(--bg);
+}
+
+resendContainer {
+    text-align: center;
+    margin-top: 20px;
+    width: 50%;
+}
+
+h2 {
+    text-align: center;
+    color: var(--accent);
+    font-family: Georgia, sans-serif;
+    margin-bottom: 20px;
+}
+
+h3 {
+    text-align: center;
+    color: var(--accent);
+    font-family: Georgia, sans-serif;
+    margin-top: 20px;
+}
+
+p {
+    color: var(--accent);
+    font-family: Georgia, sans-serif;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    text-align: center;
+}
+

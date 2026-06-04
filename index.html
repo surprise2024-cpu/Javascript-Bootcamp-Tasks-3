@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SignUp Portal</title>
+</head>
+<body>
+    <link rel="stylesheet" href="style.css">
+
+    <h2>Sign Up Form</h2>
+    <form id="signUpForm">
+
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username">
+        <span class = "error" id="usernameError" style="color: red;"></span>
+        
+        <br>
+        
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email">
+        <span class = "error" id="emailError" style="color: red;"></span>
+        
+        <br>
+        
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password">
+        <span class = "error" id="passwordError" style="color: red;"></span>
+        
+        <br>
+
+        <label>
+            <input type="checkbox" id="terms" name="terms">
+            I agree to the terms and conditions. <br>
+            <span class = "error" id="termsError" style="color: red;"></span>
+        </label>
+        
+        <br>
+
+        <button type="submit">Sign Up</button>
+    </form>
+
+    <br>
+
+    <div id="resendContainer">
+        <button id="resendBtn" disabled>Resend Confirmation Email (10)</button>
+    </div>
+
+    <div id="output"></div>
+
+    <script src="validation.js"></script>
+    <script src="async.js"></script>
+</body>
+</html>
